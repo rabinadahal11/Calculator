@@ -1,6 +1,6 @@
 # Calculator
 A simple calculator using HTML,CSS and Javascript.
-# Calculator Assignment
+
 
 ## Introduction
 This is a simple calculator developed using HTML, CSS and JavaScript. It allows users to perform basic arithmetic operations.
@@ -21,5 +21,5 @@ This is a simple calculator developed using HTML, CSS and JavaScript. It allows 
 1. Enter the first number.
 2. Enter the second number.
 3. Select the desired arithmetic operation.
-4. Click the Calculate button.
+4. Click the calculate button.
 5. The result will be displayed on the screen.
