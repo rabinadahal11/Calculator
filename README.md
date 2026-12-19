@@ -1,5 +1,5 @@
 # Calculator
-A simple calculator built using HTML,CSS and Javascript.
+A basic calculator that performs addition, subtraction, multiplication, and division.
 
 
 ## Introduction
